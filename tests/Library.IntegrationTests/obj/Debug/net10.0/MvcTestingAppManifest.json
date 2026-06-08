@@ -1,0 +1,6 @@
+{
+  "Library.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\Repo\\LibraryManagement\\src\\Library.Api",
+  "Library.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\Repo\\LibraryManagement\\src\\Library.Application",
+  "Library.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\Repo\\LibraryManagement\\src\\Library.Domain",
+  "Library.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\Repo\\LibraryManagement\\src\\Library.Infrastructure"
+}
