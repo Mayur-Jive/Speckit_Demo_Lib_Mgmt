@@ -25,7 +25,7 @@ public class BookController : ControllerBase
         try
         {
             var book = await _bookService.CreateAsync(request.Title, request.Author, request.TotalCopies, cancellationToken);
-            var response = new BookResponse(book.Id, book.Title, book.Author, book.TotalCopies, book.CopiesAvailable);
+            var response = new BookResponse(book.Id, book.Title, book.Author, book.TotalCopies, book.TotalCopies);
             return CreatedAtAction(nameof(Get), new { id = book.Id }, response);
         }
         catch (ArgumentException ex)

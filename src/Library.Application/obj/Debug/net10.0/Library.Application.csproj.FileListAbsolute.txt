@@ -8,6 +8,7 @@ E:\Repo\LibraryManagement\src\Library.Application\obj\Debug\net10.0\Library.Appl
 E:\Repo\LibraryManagement\src\Library.Application\obj\Debug\net10.0\Library.Application.AssemblyInfoInputs.cache
 E:\Repo\LibraryManagement\src\Library.Application\obj\Debug\net10.0\Library.Application.AssemblyInfo.cs
 E:\Repo\LibraryManagement\src\Library.Application\obj\Debug\net10.0\Library.Application.csproj.CoreCompileInputs.cache
+E:\Repo\LibraryManagement\src\Library.Application\obj\Debug\net10.0\Library.Application.sourcelink.json
 E:\Repo\LibraryManagement\src\Library.Application\obj\Debug\net10.0\Library..D137A66B.Up2Date
 E:\Repo\LibraryManagement\src\Library.Application\obj\Debug\net10.0\Library.Application.dll
 E:\Repo\LibraryManagement\src\Library.Application\obj\Debug\net10.0\refint\Library.Application.dll

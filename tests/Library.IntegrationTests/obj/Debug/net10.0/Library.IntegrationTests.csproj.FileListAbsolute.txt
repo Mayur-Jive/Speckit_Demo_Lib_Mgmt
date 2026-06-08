@@ -466,6 +466,7 @@ E:\Repo\LibraryManagement\tests\Library.IntegrationTests\obj\Debug\net10.0\Libra
 E:\Repo\LibraryManagement\tests\Library.IntegrationTests\obj\Debug\net10.0\Library.IntegrationTests.AssemblyInfoInputs.cache
 E:\Repo\LibraryManagement\tests\Library.IntegrationTests\obj\Debug\net10.0\Library.IntegrationTests.AssemblyInfo.cs
 E:\Repo\LibraryManagement\tests\Library.IntegrationTests\obj\Debug\net10.0\Library.IntegrationTests.csproj.CoreCompileInputs.cache
+E:\Repo\LibraryManagement\tests\Library.IntegrationTests\obj\Debug\net10.0\Library.IntegrationTests.sourcelink.json
 E:\Repo\LibraryManagement\tests\Library.IntegrationTests\obj\Debug\net10.0\Library..1AA434AE.Up2Date
 E:\Repo\LibraryManagement\tests\Library.IntegrationTests\obj\Debug\net10.0\Library.IntegrationTests.dll
 E:\Repo\LibraryManagement\tests\Library.IntegrationTests\obj\Debug\net10.0\refint\Library.IntegrationTests.dll

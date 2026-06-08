@@ -1,7 +1,32 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "E:\\Repo\\LibraryManagement\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-8444-444444444444}|src\\Library.Api\\Library.Api.csproj|e:\\repo\\librarymanagement\\src\\library.api\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-8444-444444444444}|src\\Library.Api\\Library.Api.csproj|solutionrelative:src\\library.api\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3333333-3333-4333-8333-333333333333}|src\\Library.Infrastructure\\Library.Infrastructure.csproj|e:\\repo\\librarymanagement\\src\\library.infrastructure\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3333333-3333-4333-8333-333333333333}|src\\Library.Infrastructure\\Library.Infrastructure.csproj|solutionrelative:src\\library.infrastructure\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2222222-2222-4222-8222-222222222222}|src\\Library.Application\\Library.Application.csproj|e:\\repo\\librarymanagement\\src\\library.application\\interfaces\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2222222-2222-4222-8222-222222222222}|src\\Library.Application\\Library.Application.csproj|solutionrelative:src\\library.application\\interfaces\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2222222-2222-4222-8222-222222222222}|src\\Library.Application\\Library.Application.csproj|e:\\repo\\librarymanagement\\src\\library.application\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2222222-2222-4222-8222-222222222222}|src\\Library.Application\\Library.Application.csproj|solutionrelative:src\\library.application\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-8444-444444444444}|src\\Library.Api\\Library.Api.csproj|e:\\repo\\librarymanagement\\src\\library.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-8444-444444444444}|src\\Library.Api\\Library.Api.csproj|solutionrelative:src\\library.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2222222-2222-4222-8222-222222222222}|src\\Library.Application\\Library.Application.csproj|e:\\repo\\librarymanagement\\src\\library.application\\services\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2222222-2222-4222-8222-222222222222}|src\\Library.Application\\Library.Application.csproj|solutionrelative:src\\library.application\\services\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +34,89 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "E:\\Repo\\LibraryManagement\\src\\Library.Application\\Interfaces\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "src\\Library.Application\\Interfaces\\IBookRepository.cs",
+              "ToolTip": "E:\\Repo\\LibraryManagement\\src\\Library.Application\\Interfaces\\IBookRepository.cs",
+              "RelativeToolTip": "src\\Library.Application\\Interfaces\\IBookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T08:38:56.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "E:\\Repo\\LibraryManagement\\src\\Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "RelativeDocumentMoniker": "src\\Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "ToolTip": "E:\\Repo\\LibraryManagement\\src\\Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "RelativeToolTip": "src\\Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T08:37:07.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "E:\\Repo\\LibraryManagement\\src\\Library.Application\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "src\\Library.Application\\Services\\BookService.cs",
+              "ToolTip": "E:\\Repo\\LibraryManagement\\src\\Library.Application\\Services\\BookService.cs",
+              "RelativeToolTip": "src\\Library.Application\\Services\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T08:36:29.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "E:\\Repo\\LibraryManagement\\src\\Library.Application\\Services\\IBookService.cs",
+              "RelativeDocumentMoniker": "src\\Library.Application\\Services\\IBookService.cs",
+              "ToolTip": "E:\\Repo\\LibraryManagement\\src\\Library.Application\\Services\\IBookService.cs",
+              "RelativeToolTip": "src\\Library.Application\\Services\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T08:16:50.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\Repo\\LibraryManagement\\src\\Library.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "src\\Library.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\Repo\\LibraryManagement\\src\\Library.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "src\\Library.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T07:42:21.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "E:\\Repo\\LibraryManagement\\src\\Library.Api\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "src\\Library.Api\\Controllers\\BookController.cs",
+              "ToolTip": "E:\\Repo\\LibraryManagement\\src\\Library.Api\\Controllers\\BookController.cs",
+              "RelativeToolTip": "src\\Library.Api\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T07:09:24.586Z",
+              "EditorCaption": ""
             }
           ]
         }

@@ -11,6 +11,7 @@ E:\Repo\LibraryManagement\src\Library.Infrastructure\obj\Debug\net10.0\Library.I
 E:\Repo\LibraryManagement\src\Library.Infrastructure\obj\Debug\net10.0\Library.Infrastructure.AssemblyInfoInputs.cache
 E:\Repo\LibraryManagement\src\Library.Infrastructure\obj\Debug\net10.0\Library.Infrastructure.AssemblyInfo.cs
 E:\Repo\LibraryManagement\src\Library.Infrastructure\obj\Debug\net10.0\Library.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Repo\LibraryManagement\src\Library.Infrastructure\obj\Debug\net10.0\Library.Infrastructure.sourcelink.json
 E:\Repo\LibraryManagement\src\Library.Infrastructure\obj\Debug\net10.0\Library..FAF1E3BF.Up2Date
 E:\Repo\LibraryManagement\src\Library.Infrastructure\obj\Debug\net10.0\Library.Infrastructure.dll
 E:\Repo\LibraryManagement\src\Library.Infrastructure\obj\Debug\net10.0\refint\Library.Infrastructure.dll

@@ -52,8 +52,8 @@ public class AuthService : IAuthService
 
     private string GenerateToken(User user)
     {
-        var key = _configuration["JwtKey"] ?? "dev-secret-key-please-change";
-        var issuer = _configuration["JwtIssuer"] ?? "library-api";
+        var key = _configuration["Jwt:Key"] ?? "dev-secret-key-please-change";
+        var issuer = _configuration["Jwt:Issuer"] ?? "LibraryApi";
         var signingKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(key));
         var creds = new SigningCredentials(signingKey, SecurityAlgorithms.HmacSha256);
 
@@ -61,7 +61,7 @@ public class AuthService : IAuthService
         {
             new Claim(ClaimTypes.NameIdentifier, user.Id.ToString()),
             new Claim(ClaimTypes.Name, user.UserName),
-            new Claim(ClaimTypes.Role, user.Role ?? "User")
+            new Claim("role", user.Role ?? "User")
         };
 
         var token = new JwtSecurityToken(issuer, issuer, claims, expires: DateTime.UtcNow.AddHours(8), signingCredentials: creds);

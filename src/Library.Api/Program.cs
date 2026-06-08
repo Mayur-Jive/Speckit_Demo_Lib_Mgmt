@@ -1,10 +1,14 @@
-using Library.Infrastructure.Persistence;
-using Library.Infrastructure.Repositories;
-using Library.Application.Interfaces;
-using Library.Application.Services;
-using Microsoft.EntityFrameworkCore;
 using FluentValidation;
 using FluentValidation.AspNetCore;
+using Library.Application.Interfaces;
+using Library.Application.Services;
+using Library.Infrastructure.Persistence;
+using Library.Infrastructure.Repositories;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
+using System.Security.Claims;
+using System.Text;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -21,10 +25,34 @@ builder.Services.AddScoped<IBorrowRepository, BorrowRepository>();
 
 // Register application services
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<IBookService, BookService>();
+builder.Services.AddScoped<IBorrowService, BorrowService>();
 
 // Register FluentValidation: scan assembly for validators and enable automatic validation
 builder.Services.AddFluentValidationAutoValidation();
 builder.Services.AddValidatorsFromAssemblyContaining<Library.Application.Validators.CreateBookRequestValidator>();
+
+builder.Services
+    .AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+    .AddJwtBearer(options =>
+    {
+        options.TokenValidationParameters = new TokenValidationParameters
+        {
+            ValidateIssuer = true,
+            ValidateAudience = true,
+            ValidateLifetime = true,
+            ValidateIssuerSigningKey = true,
+
+            ValidIssuer = builder.Configuration["Jwt:Issuer"],
+            ValidAudience = builder.Configuration["Jwt:Audience"],
+            IssuerSigningKey = new SymmetricSecurityKey(
+                Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"]!)),
+
+            RoleClaimType = "role"
+        };
+    });
+
+builder.Services.AddAuthorization();
 
 // Add controllers for MVC-style controllers (AuthController)
 builder.Services.AddControllers();
@@ -91,8 +119,13 @@ if (app.Environment.IsDevelopment())
 
 app.MapGet("/", () => Results.Ok(new { Status = "Library API", Version = "0.1" }));
 
+
+
 // Map controllers (AuthController)
 app.MapControllers();
+
+app.UseAuthentication();
+app.UseAuthorization();
 
 app.Run();
 

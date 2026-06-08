@@ -107,6 +107,7 @@ E:\Repo\LibraryManagement\tests\Library.UnitTests\obj\Debug\net10.0\Library.Unit
 E:\Repo\LibraryManagement\tests\Library.UnitTests\obj\Debug\net10.0\Library.UnitTests.AssemblyInfoInputs.cache
 E:\Repo\LibraryManagement\tests\Library.UnitTests\obj\Debug\net10.0\Library.UnitTests.AssemblyInfo.cs
 E:\Repo\LibraryManagement\tests\Library.UnitTests\obj\Debug\net10.0\Library.UnitTests.csproj.CoreCompileInputs.cache
+E:\Repo\LibraryManagement\tests\Library.UnitTests\obj\Debug\net10.0\Library.UnitTests.sourcelink.json
 E:\Repo\LibraryManagement\tests\Library.UnitTests\obj\Debug\net10.0\Library..B71A243B.Up2Date
 E:\Repo\LibraryManagement\tests\Library.UnitTests\obj\Debug\net10.0\Library.UnitTests.dll
 E:\Repo\LibraryManagement\tests\Library.UnitTests\obj\Debug\net10.0\refint\Library.UnitTests.dll

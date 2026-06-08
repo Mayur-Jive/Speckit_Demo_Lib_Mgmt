@@ -152,6 +152,7 @@ E:\Repo\LibraryManagement\src\Library.Api\obj\Debug\net10.0\Library.Api.Assembly
 E:\Repo\LibraryManagement\src\Library.Api\obj\Debug\net10.0\Library.Api.csproj.CoreCompileInputs.cache
 E:\Repo\LibraryManagement\src\Library.Api\obj\Debug\net10.0\Library.Api.MvcApplicationPartsAssemblyInfo.cs
 E:\Repo\LibraryManagement\src\Library.Api\obj\Debug\net10.0\Library.Api.MvcApplicationPartsAssemblyInfo.cache
+E:\Repo\LibraryManagement\src\Library.Api\obj\Debug\net10.0\Library.Api.sourcelink.json
 E:\Repo\LibraryManagement\src\Library.Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
 E:\Repo\LibraryManagement\src\Library.Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 E:\Repo\LibraryManagement\src\Library.Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json

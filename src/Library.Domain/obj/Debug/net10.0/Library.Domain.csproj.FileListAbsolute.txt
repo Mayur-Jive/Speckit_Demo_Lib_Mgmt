@@ -5,6 +5,7 @@ E:\Repo\LibraryManagement\src\Library.Domain\obj\Debug\net10.0\Library.Domain.Ge
 E:\Repo\LibraryManagement\src\Library.Domain\obj\Debug\net10.0\Library.Domain.AssemblyInfoInputs.cache
 E:\Repo\LibraryManagement\src\Library.Domain\obj\Debug\net10.0\Library.Domain.AssemblyInfo.cs
 E:\Repo\LibraryManagement\src\Library.Domain\obj\Debug\net10.0\Library.Domain.csproj.CoreCompileInputs.cache
+E:\Repo\LibraryManagement\src\Library.Domain\obj\Debug\net10.0\Library.Domain.sourcelink.json
 E:\Repo\LibraryManagement\src\Library.Domain\obj\Debug\net10.0\Library.Domain.dll
 E:\Repo\LibraryManagement\src\Library.Domain\obj\Debug\net10.0\refint\Library.Domain.dll
 E:\Repo\LibraryManagement\src\Library.Domain\obj\Debug\net10.0\Library.Domain.pdb
